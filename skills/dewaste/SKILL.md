@@ -13,7 +13,7 @@ Only touch lines the diff adds or changes, unless asked to go wider.
 
 - A "why" that depends on temporary context: an issue number, how a bug was found, "fixed X", "now uses Y", "previously Z".
 - A "why" that depends on implementation elsewhere, e.g. "because the later `groupby` raises KeyError". It goes stale when that code changes.
-- A comment that restates the code line by line. Keep a one-line "what" when it helps.
+- A comment that restates the code or says what the code already makes obvious.
 - Issue or PR references like "(Issue #123)" that only say where the change came from. `git blame` already links code to history.
 
 Keep:
@@ -23,7 +23,7 @@ Keep:
 
 ### Stopgaps
 
-If the code is a stopgap that will likely need a proper fix, make sure it has a `NOTE:` with its history: what the code did before, what changed and in which issue or PR (a closed one is fine), and why only this much was done. Remove any undecided fix plan from it, and do not turn it into a `TODO:` unless the fix is decided and tracked.
+Do not add a `NOTE:` to code just because it might be a stopgap. If a `NOTE:` exists, keep only what the code doesn't handle and why; remove history (what it did before, which issue changed it) and any undecided fix plan. Do not turn it into a `TODO:` unless the fix is decided and tracked.
 
 ### Tests
 

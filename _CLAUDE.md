@@ -2,8 +2,8 @@
 
 Code, comments, and tests describe what the code is now, not how it got here. History belongs in commits, PRs, and design docs.
 
-- Comments: say what the code does. Add a "why" only if it can't be read from the code and will stay true (e.g. a domain rule). No issue/PR references unless the reader must follow them (open-issue TODO, upstream bug workaround).
-- Stopgaps: leave a `NOTE:` with what it did before, what changed (issue/PR), and why only this much. No fix plan unless decided and tracked.
+- Comments: default to none; names and structure should make the code readable. Add one only for what the code cannot say: a durable "why" (e.g. a domain rule), a non-obvious constraint, or a warning. Never restate the code. No issue/PR references unless the reader must follow them (open-issue TODO, upstream bug workaround).
+- Stopgaps: if code is knowingly incomplete, a short `NOTE:` saying what it doesn't handle and why is fine. History goes in the commit or PR. No fix plan unless decided and tracked.
 - Tests: commit only tests of behavior. A test that only checks that a change happened (would it exist if the code had been written this way from the start?) is for verifying during work; don't commit it.
 
 # Git
