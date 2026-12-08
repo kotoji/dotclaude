@@ -5,7 +5,8 @@ Git-managed configuration files for `~/.claude/`.
 ## Structure
 
 ```
-CLAUDE.md          Global instructions for Claude Code (user preferences, language, working style)
+_CLAUDE.md         Global instructions for Claude Code, linked as ~/.claude/CLAUDE.md
+CLAUDE.md          Instructions for working in this repo
 TINA_PERSONA.md    KMNZ TINA persona definition for Discord responses
 settings.json      permissions, hooks, model, plugins, statusline
 discord-notify.sh  Discord webhook notification script
