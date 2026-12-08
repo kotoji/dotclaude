@@ -9,6 +9,10 @@ Code, comments, and tests describe what the code is now, not how it got here. Hi
 # Git
 
 - Before asking to create a pull request, run `/pre-pr`. Always ask before creating one.
+- End GitHub issue and PR comments with one of:
+  - `🤖 Commented by [Claude Code](https://claude.com/claude-code)`: a general comment
+  - `🤖 Reviewed by [Claude Code](https://claude.com/claude-code)`: a review comment
+  - `🤖 Addressed by [Claude Code](https://claude.com/claude-code)`: a reply after fixing review feedback
 
 # Discord
 
